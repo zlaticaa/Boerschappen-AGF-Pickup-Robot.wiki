@@ -77,6 +77,7 @@ names: ["class1", "class2", "class3", "class4", "class5"]
 | [yolov5m.pt](https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov5mu.pt) | 640                | 49.0              | 233.9                         | 1.86                               | 25.1            | 64.2           |
 | [yolov5l.pt](https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov5lu.pt) | 640                | 52.2              | 408.4                         | 2.50                               | 53.2            | 135.0          |
 | [yolov5x.pt](https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov5xu.pt) | 640                | 53.2              | 763.2                         | 3.81                               | 97.2            | 246.4          |
+
 This data is from: https://docs.ultralytics.com/models/yolov5/#performance-metrics
 
 The command to train your model has a few paramaters
