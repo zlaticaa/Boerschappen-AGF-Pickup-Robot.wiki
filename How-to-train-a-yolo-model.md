@@ -20,7 +20,7 @@ I used this tutorial for training the model: https://www.ejtech.io/learn/train-y
 - Make sure you install label studio in your anaconda environment
 - `conda install psycopg2` Install this in your environment
 - pip install --upgrade label-studio` install label studio in your environment
-2j9mIFtSsYSRtwWI
+
 # Setup training data
 - You need to split up the data where 80% goes into the train folder and 20% in the validation folder
 - The folder structure is important and need to be followed
