@@ -126,7 +126,7 @@ The script has the following parameters
 `python yolo_detect.py --model=runs/detect/train/weights/best.pt --source=usb0`
 
 my results using euro coin detection (my webcam is not so good with focusing close up)
-![[python_2CGisjrSw3.png]]
+<img width="640" height="480" alt="python_2CGisjrSw3" src="https://github.com/user-attachments/assets/a74e5f62-cf97-4210-9138-a5de2e0009ac" />
 
 # Convert .pt to .blob
 In order to run your new trained model on the oak-d pro we need to convert it to a .blob file which requires some conversion steps. To convert to a .blob we can use the blob converter from Luxonis https://blobconverter.luxonis.com/
@@ -155,7 +155,7 @@ Then convert the .pt file to onnx using the following command
 `tools best.pt --imgsz "640 640"`
 
 In the tool you an set the amount of shaves. for my coin project i do 6 as it recommended it after running my model on the camera
-![[Pasted image 20260103183620.png]]
+<img width="938" height="35" alt="Pasted image 20260103183620" src="https://github.com/user-attachments/assets/3697c07b-895b-41fa-8fa7-ddd516a3d3a1" />
 
 After using the tool you now have a .blob file
 
