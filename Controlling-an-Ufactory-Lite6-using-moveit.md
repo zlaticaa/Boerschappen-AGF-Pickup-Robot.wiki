@@ -245,6 +245,8 @@ def launch_setup(context, *args, **kwargs):
     robot_planner_node_launch = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(PathJoinSubstitution([FindPackageShare('xarm_planner'), 'launch', '_robot_planner.launch.py'])),
         launch_arguments={
+            'dof': '6',
+            'robot_type': 'lite',
             'node_executable': node_executable,
             'node_parameters': json.dumps(node_parameters)
         }.items(),
@@ -254,10 +256,12 @@ def launch_setup(context, *args, **kwargs):
         robot_planner_node_launch
     ]
 
+
 def generate_launch_description():
     return LaunchDescription([
         OpaqueFunction(function=launch_setup)
     ])
+
 ```
 
 ### Running
