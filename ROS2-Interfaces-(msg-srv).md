@@ -87,8 +87,11 @@ ros2 interface show interfaces/msg/message_name
 ros2 interface show interfaces/srv/service_name
 ```
 
-
 # Using interfaces in C++
+
+>[!warning]
+>When using the interface package inside the same workspace, make sure to first **build the interface package individually using `--packages-select`**!
+
 To use it inside your C++ code, add:
 ```c++
 #include "interfaces/msg/message_name.hpp"
